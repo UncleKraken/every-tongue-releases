@@ -1,0 +1,46 @@
+EVERY TONGUE — FREEWARE LICENCE AGREEMENT
+
+Copyright (c) 2026 Kisha Kanaan Media Team. All rights reserved.
+
+Every Tongue ("the Software") is free of charge. By installing or using the Software you agree to the
+following terms.
+
+1. YOU MAY
+   a. Download, install and use the Software free of charge, for any number of churches, ministries,
+      events and computers.
+   b. Share the original, unmodified installers obtained from the official download page.
+
+2. YOU MAY NOT
+   a. Modify, adapt, translate, decompile, disassemble or reverse engineer the Software, or create
+      derivative works based on it, except to the extent the law expressly allows this despite this
+      restriction.
+   b. Sell, rent, lease or sublicense the Software, or charge for it or for access to it.
+   c. Redistribute modified copies, or remove or change copyright notices, names or logos.
+   d. Use the Software's name or logo to promote another product without written permission.
+
+3. THIRD-PARTY SERVICES AND CONTENT
+   The Software uses services and content from third parties, including Google speech recognition (in
+   Google Chrome), Microsoft Azure Translator and Speech, Cloudflare, and Bible texts from eBible.org and
+   other public-domain or openly licensed sources. Your use of those services is subject to their own
+   terms. Each Bible text remains under its own licence, shown in the app. Open-source components bundled
+   with the Software remain under their own licences.
+
+4. PRIVACY
+   Sermon audio is sent to Google or Microsoft for speech recognition, and text is sent to Microsoft for
+   translation. Settings, sermon notes, newcomer cards and problem reports are stored on the church's
+   own computer. Keeping that data safe is the responsibility of the church running the Software.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. MACHINE
+   TRANSLATION AND SPEECH RECOGNITION CAN BE INACCURATE.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. TERMINATION
+   This licence ends automatically if you break its terms. You must then stop using and delete the
+   Software.
+
+Questions: see the official Every Tongue page.
